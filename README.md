@@ -8,11 +8,11 @@
 ### I am very experienced in bookkeeping and financial management.  I use Xero, QBO and Sage Accounts Packages.
 
 ## Now I am returning to programming, and learning Game Design
-### I am learning GDscript and the Godot game engine.
+### I am learning GDscript and the Godot game engine.  I am also brushing up my C#.
 ### I am focusing my time on learning 3d multiplayer techniques.
 ### My dream is to develop an MMO where you can live out a simulated life in an online City.
 
-- 🔭 I’m currently working on a multiplayer game. Whether it ever becomes massively multiplayer is a different question
+- 🔭 I’m currently working on a multiplayer game. I now have a small game published on the microsoft store.
 - 🌱 I’m currently learning GDscript and the Godot Game Engine
 - 👯 I’m looking to collaborate on Game Design
 - 🤔 I’m looking for help with Character Design and 3d modelling.
